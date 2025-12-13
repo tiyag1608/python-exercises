@@ -25,3 +25,4 @@ for i in range(1, 11):
 
 else:
     print(f"Out of tries! The number was {num}")
+
